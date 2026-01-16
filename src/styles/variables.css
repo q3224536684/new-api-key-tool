@@ -1,0 +1,81 @@
+:root {
+  /* Pixel Art Palette */
+  
+  /* Brand Colors - Retro Arcade Style */
+  --color-primary-light: #60A5FA;
+  --color-primary: #2563EB; 
+  --color-primary-dark: #1E40AF;
+  
+  /* Status Colors - High Contrast */
+  --color-success: #00E055; /* Arcade Green */
+  --color-warning: #FFD000; /* Arcade Yellow */
+  --color-danger: #FF2A2A;  /* Arcade Red */
+
+  /* Backgrounds */
+  --color-bg-page: #F0F0F0;     /* Light Gray */
+  --color-bg-surface: #FFFFFF;  /* White */
+  --color-bg-hover: #E0E0E0;    /* Gray Hover */
+  
+  --color-border: #000000;      /* Black Border */
+  --color-border-hover: #333333; 
+  
+  /* Text Colors */
+  --color-text-main: #000000;     
+  --color-text-secondary: #555555; 
+  --color-text-tertiary: #888888;  
+  --color-text-disabled: #AAAAAA;
+
+  /* Spacing System (4px grid for blocky feel) */
+  --space-0_5: 4px;
+  --space-1: 8px;
+  --space-1_5: 12px;
+  --space-2: 16px;
+  --space-3: 24px;
+  --space-4: 32px;
+  --space-6: 48px;
+
+  /* Border Radius - NO RADIUS for Pixel Art */
+  --radius-sm: 0px;
+  --radius-md: 0px;
+  --radius-lg: 0px;
+
+  /* Borders */
+  --border-width: 2px;
+  --border-width-thick: 4px;
+
+  /* Shadows (Hard Shadows) */
+  --shadow-xs: 2px 2px 0px rgba(0, 0, 0, 0.2);
+  --shadow-sm: 4px 4px 0px rgba(0, 0, 0, 1);
+  --shadow-md: 6px 6px 0px rgba(0, 0, 0, 1);
+  --shadow-lg: 8px 8px 0px rgba(0, 0, 0, 1);
+
+  /* Fonts */
+  --font-display: 'Fusion Pixel 12px Proportional SC', cursive;
+  --font-body: 'Fusion Pixel 12px Monospaced SC', monospace;
+
+  /* Transitions - Instant or Step */
+  --transition-fast: 0s;
+  --transition-base: 0s;
+}
+
+/* Dark Mode Support (Retro Dark) */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-bg-page: #202020;
+    --color-bg-surface: #000000;
+    --color-bg-hover: #333333;
+    
+    --color-border: #FFFFFF;
+    --color-border-hover: #DDDDDD;
+    
+    --color-text-main: #FFFFFF;
+    --color-text-secondary: #CCCCCC;
+    --color-text-tertiary: #999999;
+    --color-text-disabled: #666666;
+    
+    /* In dark mode, shadows might need to be different or used differently */
+    --shadow-xs: 2px 2px 0px rgba(255, 255, 255, 0.2);
+    --shadow-sm: 4px 4px 0px rgba(255, 255, 255, 1);
+    --shadow-md: 6px 6px 0px rgba(255, 255, 255, 1);
+  }
+}

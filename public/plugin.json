@@ -1,0 +1,15 @@
+{
+  "main": "index.html",
+  "preload": "preload/services.js",
+  "logo": "logo.png",
+  "features": [
+    {
+      "code": "token-manager",
+      "explain": "NewApi令牌管理与查询工具",
+      "cmds": [
+        "newapi",
+        "余量查询"
+      ]
+    }
+  ]
+}
